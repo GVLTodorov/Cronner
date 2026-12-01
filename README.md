@@ -1,4 +1,4 @@
-# Cronner Docker Image with CRON functionality
+# <img src="icon.svg" width="32" height="32" align="center" alt=""> Cronner Docker Image with CRON functionality
 
 ## Predefined Folders
 
